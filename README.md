@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@Blazity](https://github.com/Blazity) in [Blazity/next-saas-starter](https://github.com/Blazity/next-saas-starter).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 <br/>
 <p align="center">
 
